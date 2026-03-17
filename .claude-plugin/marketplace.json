@@ -1,0 +1,15 @@
+﻿{
+  "name": "marco-skills",
+  "owner": { "name": "Marco Pascuzzi" },
+  "metadata": {
+    "description": "WordPress, SEO e Marketing skills",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    { "name": "wordpress-skills", "source": "./plugins/wordpress-skills", "description": "WordPress development skills" },
+    { "name": "seo-skills", "source": "./plugins/seo-skills", "description": "SEO audit e ottimizzazione" },
+    { "name": "marketing-skills", "source": "./plugins/marketing-skills", "description": "Marketing e copywriting" },
+    { "name": "web-assets", "source": "./plugins/web-assets", "description": "Favicon, icone PWA, Open Graph" }
+  ]
+}
